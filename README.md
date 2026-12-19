@@ -118,6 +118,7 @@ Alternative Languages groups
 - [Deflast.finance](https://deflast.finance/)
 - [Staked.us Robo-Yield](https://staked.us)
 - [PieDAO.org](https://PieDao.org)
+- [Bitpont Earn](https://www.bitpont.com/earn/ethereum/aave/usdc/)
 
 ### Aave Protocol Dashboard
 
